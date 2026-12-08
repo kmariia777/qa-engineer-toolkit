@@ -6,7 +6,7 @@ Practical templates, Playwright snippets, and short guides for QA engineers — 
 
 - **templates/** — copy-paste bug report, lean test plan, exploratory testing charter, and FinTech release regression checklist
 - **playwright-snippets/** — small, runnable Playwright + TypeScript examples (API testing, network mocking, accessibility checks, login with storageState)
-- **articles/** — short practical guides: risk-based testing, debugging flaky tests, writing bug reports devs fix fast
+- **articles/** — short practical guides: risk-based testing, debugging flaky tests, writing bug reports devs fix fast, testing payments without touching prod data
 
 ## Reading list
 
