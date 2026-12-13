@@ -1,11 +1,12 @@
 # QA Engineer Toolkit 🧰
 
+
 Practical templates, Playwright snippets, and short guides for QA engineers — maintained by Maria Kobylianska, Senior QA Engineer (FinTech).
 
 ## What's inside
 
 - **templates/** — copy-paste bug report, lean test plan, exploratory testing charter, and FinTech release regression checklist
-- **playwright-snippets/** — small, runnable Playwright + TypeScript examples (API testing, network mocking, accessibility checks, login with storageState)
+- **playwright-snippets/** — small, runnable Playwright + TypeScript examples (API testing, network mocking, accessibility checks, login with storageState, API setup and cleanup)
 - **articles/** — short practical guides: risk-based testing, debugging flaky tests, writing bug reports devs fix fast, testing payments without touching prod data
 
 ## Reading list
